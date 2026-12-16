@@ -1,0 +1,7 @@
+# Runtime data (create it with seed_demo_data.py)
+user_data.txt
+employee_data.txt
+*.db
+__pycache__/
+*.pyc
+.venv/
